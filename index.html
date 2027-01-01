@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Care Life Humanity Trust | Care Today, Better Tomorrow</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Poppins', sans-serif; }
+        .brand-gradient { background: linear-gradient(135deg, #0284c7 0%, #16a34a 100%); }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- Top Registration & Quick Contact Bar -->
+    <div class="bg-slate-900 text-slate-200 text-xs py-2 px-4">
+        <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2">
+            <div>
+                <span class="font-semibold text-emerald-400">Reg. No:</span> 12/03/2026/47 &nbsp;|&nbsp; 
+                <span class="font-semibold text-sky-400">Darpan ID:</span> UP/2026/1044255
+            </div>
+            <div class="flex flex-wrap items-center gap-4">
+                <a href="tel:+919548276096" class="hover:text-emerald-400 transition">
+                    <i class="fas fa-phone-alt text-emerald-400 mr-1"></i> +91 95482 76096
+                </a>
+                <a href="mailto:Carelifehumanitytrust@gmail.com" class="hidden sm:inline hover:text-sky-400 transition">
+                    <i class="fas fa-envelope text-sky-400 mr-1"></i> Carelifehumanitytrust@gmail.com
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <!-- Logo & Brand Name -->
+                <a href="#" class="flex items-center gap-3">
+                    <img src="images/logo.jpg" alt="Care Life Humanity Trust Logo" class="h-14 w-14 object-contain rounded-lg">
+                    <div>
+                        <span class="text-xl sm:text-2xl font-bold text-sky-700 block leading-none">Care Life</span>
+                        <span class="text-xs font-semibold tracking-widest text-emerald-600 uppercase">Humanity Trust</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-7 font-medium text-slate-600">
+                    <a href="#home" class="hover:text-sky-600 transition">Home</a>
+                    <a href="#about" class="hover:text-sky-600 transition">About Us</a>
+                    <a href="#services" class="hover:text-sky-600 transition">Services</a>
+                    <a href="#gallery" class="hover:text-sky-600 transition">Medical Camps</a>
+                    <a href="#leadership" class="hover:text-sky-600 transition">Leadership</a>
+                    <a href="https://wa.me/919548276096?text=Assalamu%20Alaikum%20/%20Namaste,%20mujhe%20Care%20Life%20Humanity%20Trust%20ke%20baare%20me%20jankari%20/%20donation%20ke%20liye%20baat%20karni%20hai." target="_blank" class="bg-emerald-600 text-white px-5 py-2.5 rounded-full shadow hover:bg-emerald-700 transition flex items-center gap-2">
+                        <i class="fab fa-whatsapp text-lg"></i> WhatsApp Us
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-btn" class="md:hidden text-slate-700 text-2xl focus:outline-none">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t px-4 pt-2 pb-4 space-y-2 shadow-lg">
+            <a href="#home" class="block py-2 text-slate-700 hover:text-sky-600">Home</a>
+            <a href="#about" class="block py-2 text-slate-700 hover:text-sky-600">About Us</a>
+            <a href="#services" class="block py-2 text-slate-700 hover:text-sky-600">Services</a>
+            <a href="#gallery" class="block py-2 text-slate-700 hover:text-sky-600">Medical Camps</a>
+            <a href="#leadership" class="block py-2 text-slate-700 hover:text-sky-600">Leadership</a>
+            <a href="#contact" class="block py-2 text-sky-600 font-semibold">Contact / Donate</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative bg-gradient-to-br from-sky-50 via-white to-emerald-50 py-16 lg:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
+            <div>
+                <span class="inline-block bg-emerald-100 text-emerald-800 text-xs font-semibold px-3 py-1 rounded-full mb-4">
+                    <i class="fas fa-heart mr-1"></i> Care Today, Better Tomorrow
+                </span>
+                <h1 class="text-4xl sm:text-5xl font-bold text-slate-900 leading-tight mb-6">
+                    Free Healthcare &amp; Medical Help for <span class="text-sky-600">Every</span> <span class="text-emerald-600">Life</span>
+                </h1>
+                <p class="text-lg text-slate-600 mb-8 leading-relaxed">
+                    Care Life Humanity Trust gaon, shehro aur hospitals me jaakar zaruratmand logon ko bilkul muft (free of cost) medical checkup, dawaiyan aur health guidance provide karata hai.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="https://wa.me/919548276096?text=Namaste,%20mujhe%20medical%20help%20ya%20camp%20ke%20baare%20me%20jankari%20chahiye." target="_blank" class="brand-gradient text-white font-semibold px-7 py-3.5 rounded-full shadow-lg hover:shadow-xl transition flex items-center gap-2">
+                        <i class="fab fa-whatsapp text-xl"></i> Get Info on WhatsApp
+                    </a>
+                    <a href="https://wa.me/919548276096?text=Namaste,%20main%20Care%20Life%20Humanity%20Trust%20me%20Donation%20/%20Sahyog%20karna%20chahta%20hun." target="_blank" class="bg-white text-emerald-700 border-2 border-emerald-600 font-semibold px-7 py-3.5 rounded-full hover:bg-emerald-50 transition flex items-center gap-2">
+                        <i class="fas fa-hand-holding-heart"></i> Ask About Donation
+                    </a>
+                </div>
+            </div>
+            <div class="relative">
+                <img src="images/camp3.jpg" alt="Care Life Health Checkup Camp" class="rounded-2xl shadow-2xl w-full object-cover h-[400px]">
+                <div class="absolute -bottom-6 -left-6 bg-white p-5 rounded-xl shadow-xl border border-slate-100 hidden sm:flex items-center gap-4">
+                    <div class="bg-emerald-100 text-emerald-600 p-3 rounded-full text-2xl">
+                        <i class="fas fa-hand-holding-medical"></i>
+                    </div>
+                    <div>
+                        <p class="text-2xl font-bold text-slate-900">100% Free</p>
+                        <p class="text-xs text-slate-500">Checkups, BP, Sugar &amp; Medicines</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About & Legal Credentials -->
+    <section id="about" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <h2 class="text-3xl font-bold text-slate-900 mb-4">About Care Life Humanity Trust</h2>
+                <p class="text-slate-600">
+                    "Good Health, Better Life" ke mission ke saath humara trust Uttar Pradesh aur aas-paas ke kshetron me health awareness, free camps aur hospital assistance ke madhyam se manavta ki seva kar raha hai.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6 bg-slate-50 p-6 sm:p-8 rounded-2xl border border-slate-200">
+                <div class="flex items-start gap-4">
+                    <div class="bg-sky-100 text-sky-600 p-3 rounded-lg text-xl"><i class="fas fa-file-contract"></i></div>
+                    <div>
+                        <h3 class="font-semibold text-slate-900">Registered Trust</h3>
+                        <p class="text-sm text-slate-600 mt-1">Reg. No: <strong>12/03/2026/47</strong><br>Indian Trusts Act, 1882</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-4">
+                    <div class="bg-emerald-100 text-emerald-600 p-3 rounded-lg text-xl"><i class="fas fa-check-circle"></i></div>
+                    <div>
+                        <h3 class="font-semibold text-slate-900">NITI Aayog Verified</h3>
+                        <p class="text-sm text-slate-600 mt-1">Darpan ID: <strong>UP/2026/1044255</strong><br>Active NPO Status</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-4">
+                    <div class="bg-amber-100 text-amber-600 p-3 rounded-lg text-xl"><i class="fas fa-hospital-user"></i></div>
+                    <div>
+                        <h3 class="font-semibold text-slate-900">Focus Sectors</h3>
+                        <p class="text-sm text-slate-600 mt-1">Health &amp; Family Welfare, Rural Camps, Hospital Support &amp; Nutrition</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-16 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <h2 class="text-3xl font-bold text-slate-900 mb-3">Our Free Medical Services</h2>
+                <p class="text-slate-600">Har zaruratmand vyakti tak behtar swasthya suvidhayein pahunchana hi hamara lakshya hai.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md transition border border-slate-100">
+                    <div class="w-12 h-12 bg-sky-100 text-sky-600 rounded-xl flex items-center justify-center text-2xl mb-4">
+                        <i class="fas fa-stethoscope"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-2">General Health Checkup</h3>
+                    <p class="text-sm text-slate-600">Gaon aur shehro me free medical camps lagakar qualified doctors dwara poora health checkup.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md transition border border-slate-100">
+                    <div class="w-12 h-12 bg-rose-100 text-rose-600 rounded-xl flex items-center justify-center text-2xl mb-4">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-2">BP &amp; Sugar Screening</h3>
+                    <p class="text-sm text-slate-600">Blood pressure, diabetes (glucometer check) aur fever/infection ki muft jaanch aur salah.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md transition border border-slate-100">
+                    <div class="w-12 h-12 bg-emerald-100 text-emerald-600 rounded-xl flex items-center justify-center text-2xl mb-4">
+                        <i class="fas fa-pills"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-2">Free Medicine Distribution</h3>
+                    <p class="text-sm text-slate-600">Checkup ke baad zaruri primary dawaiyan aur basic medicine guidance bilkul free di jaati hai.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md transition border border-slate-100">
+                    <div class="w-12 h-12 bg-amber-100 text-amber-600 rounded-xl flex items-center justify-center text-2xl mb-4">
+                        <i class="fas fa-hospital"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-2">Hospital Assistance</h3>
+                    <p class="text-sm text-slate-600">Hospitals me jaakar gareeb aur asahay mareezon ke ilaaj aur admission me poori madad.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Camp Photo Gallery -->
+    <section id="gallery" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <h2 class="text-3xl font-bold text-slate-900 mb-3">Health Checkup Camp Glimpses</h2>
+                <p class="text-slate-600">Hamari medical team aur volunteers dwara lagaye gaye health camps ki kuch jhalkiyan.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="overflow-hidden rounded-2xl shadow-md group">
+                    <img src="images/camp1.jpg" alt="Patient Consultation at Camp" class="w-full h-72 object-cover group-hover:scale-105 transition duration-300">
+                </div>
+                <div class="overflow-hidden rounded-2xl shadow-md group">
+                    <img src="images/camp2.jpg" alt="Medical Team and Doctors" class="w-full h-72 object-cover group-hover:scale-105 transition duration-300">
+                </div>
+                <div class="overflow-hidden rounded-2xl shadow-md group">
+                    <img src="images/camp3.jpg" alt="Free Health Checkup Camp" class="w-full h-72 object-cover group-hover:scale-105 transition duration-300">
+                </div>
+                <div class="overflow-hidden rounded-2xl shadow-md group">
+                    <img src="images/camp4.jpg" alt="Care Life Humanity Trust Volunteers" class="w-full h-72 object-cover group-hover:scale-105 transition duration-300">
+                </div>
+                <div class="overflow-hidden rounded-2xl shadow-md group">
+                    <img src="images/camp5.jpg" alt="Doctors with Free Medicines" class="w-full h-72 object-cover group-hover:scale-105 transition duration-300">
+                </div>
+                <div class="overflow-hidden rounded-2xl shadow-md group">
+                    <img src="images/camp7.jpg" alt="Senior Citizen Checkup" class="w-full h-72 object-cover group-hover:scale-105 transition duration-300">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Leadership Section (President, Secretary & Directors Photo Space) -->
+    <section id="leadership" class="py-16 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <h2 class="text-3xl font-bold text-slate-900 mb-3">Our Leadership &amp; Board Members</h2>
+                <p class="text-slate-600">Trust ke sanchalan aur samaj seva ke peeche hamari samarpit team.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                <!-- Card 1: President -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden text-center border border-slate-100 p-6">
+                    <div class="w-36 h-36 mx-auto rounded-full overflow-hidden bg-sky-50 border-4 border-sky-500 flex items-center justify-center mb-4">
+                        <!-- Photo lagane ke liye niche wali line se comment hatayein -->
+                        <!-- <img src="images/president.jpg" alt="President" class="w-full h-full object-cover"> -->
+                        <div class="text-sky-400 text-center p-2">
+                            <i class="fas fa-user-tie text-4xl mb-1"></i>
+                            <p class="text-[10px] font-medium">President Photo</p>
+                        </div>
+                    </div>
+                    <span class="bg-sky-100 text-sky-700 text-xs font-bold px-3 py-1 rounded-full">President</span>
+                    <h3 class="text-xl font-bold text-slate-900 mt-3">Javed Husain</h3>
+                    <p class="text-sm text-slate-500 mt-1">Chief Functionary &amp; Founder</p>
+                </div>
+
+                <!-- Card 2: Secretary -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden text-center border border-slate-100 p-6">
+                    <div class="w-36 h-36 mx-auto rounded-full overflow-hidden bg-emerald-50 border-4 border-emerald-500 flex items-center justify-center mb-4">
+                        <!-- <img src="images/secretary.jpg" alt="Secretary" class="w-full h-full object-cover"> -->
+                        <div class="text-emerald-500 text-center p-2">
+                            <i class="fas fa-user-tie text-4xl mb-1"></i>
+                            <p class="text-[10px] font-medium">Secretary Photo</p>
+                        </div>
+                    </div>
+                    <span class="bg-emerald-100 text-emerald-700 text-xs font-bold px-3 py-1 rounded-full">Secretary</span>
+                    <h3 class="text-xl font-bold text-slate-900 mt-3">General Secretary</h3>
+                    <p class="text-sm text-slate-500 mt-1">Operations &amp; Camp Management</p>
+                </div>
+
+                <!-- Card 3: Director / Trustee -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden text-center border border-slate-100 p-6">
+                    <div class="w-36 h-36 mx-auto rounded-full overflow-hidden bg-amber-50 border-4 border-amber-500 flex items-center justify-center mb-4">
+                        <!-- <img src="images/director.jpg" alt="Director" class="w-full h-full object-cover"> -->
+                        <div class="text-amber-500 text-center p-2">
+                            <i class="fas fa-user-tie text-4xl mb-1"></i>
+                            <p class="text-[10px] font-medium">Director Photo</p>
+                        </div>
+                    </div>
+                    <span class="bg-amber-100 text-amber-700 text-xs font-bold px-3 py-1 rounded-full">Director / Trustee</span>
+                    <h3 class="text-xl font-bold text-slate-900 mt-3">Board Director</h3>
+                    <p class="text-sm text-slate-500 mt-1">Medical Outreach &amp; Welfare</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact, Donation Inquiry & WhatsApp Section -->
+    <section id="contact" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 bg-slate-900 text-white rounded-3xl p-8 sm:p-12 shadow-xl">
+                <div>
+                    <h2 class="text-3xl font-bold mb-4">Information, Medical Help &amp; Donation</h2>
+                    <p class="text-slate-300 mb-6">
+                        Agar aapko medical help chahiye, apne gaon/shehar me camp lagwana hai, ya aap Trust me <strong>Donation / Sahyog</strong> karne ke baare me jankari lena chahte hain, to sidha WhatsApp ya call karein.
+                    </p>
+
+                    <!-- Direct WhatsApp Quick Action Buttons -->
+                    <div class="flex flex-wrap gap-3 mb-8">
+                        <a href="https://wa.me/919548276096?text=Namaste,%20mujhe%20Care%20Life%20Humanity%20Trust%20ki%20services%20ke%20baare%20me%20jankari%20chahiye." target="_blank" class="bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold px-5 py-3 rounded-xl transition flex items-center gap-2">
+                            <i class="fab fa-whatsapp text-lg"></i> General Information
+                        </a>
+                        <a href="https://wa.me/919548276096?text=Namaste,%20mujhe%20Care%20Life%20Humanity%20Trust%20me%20Donation%20karne%20ke%20baare%20me%20puchna%20hai." target="_blank" class="bg-sky-600 hover:bg-sky-700 text-white text-sm font-semibold px-5 py-3 rounded-xl transition flex items-center gap-2">
+                            <i class="fab fa-whatsapp text-lg"></i> Donation Inquiry
+                        </a>
+                    </div>
+
+                    <div class="space-y-4 text-sm border-t border-slate-800 pt-6">
+                        <div class="flex items-start gap-4">
+                            <i class="fas fa-map-marker-alt text-emerald-400 text-xl mt-1"></i>
+                            <div>
+                                <p class="font-semibold text-white">Head Office Address:</p>
+                                <p class="text-slate-300">Village &amp; Post Kazi Sarai, Tehsil &amp; District Amroha, Uttar Pradesh - 244221</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <i class="fas fa-phone-alt text-sky-400 text-xl"></i>
+                            <div>
+                                <p class="font-semibold text-white">Phone / WhatsApp Number:</p>
+                                <a href="tel:+919548276096" class="text-slate-300 hover:text-white">+91 95482 76096</a>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <i class="fas fa-envelope text-amber-400 text-xl"></i>
+                            <div>
+                                <p class="font-semibold text-white">Official Email:</p>
+                                <a href="mailto:Carelifehumanitytrust@gmail.com" class="text-slate-300 hover:text-white">Carelifehumanitytrust@gmail.com</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Direct-to-WhatsApp Form -->
+                <form id="whatsappForm" class="bg-white text-slate-800 p-6 sm:p-8 rounded-2xl space-y-4">
+                    <h3 class="text-xl font-bold text-slate-900 mb-1">Send Message on WhatsApp</h3>
+                    <p class="text-xs text-slate-500 mb-3">Details bharein aur sidha hamare WhatsApp par message bhejein.</p>
+                    <div>
+                        <label class="block text-xs font-semibold uppercase text-slate-500 mb-1">Full Name</label>
+                        <input type="text" id="userName" required placeholder="Apna naam likhein" class="w-full px-4 py-2.5 rounded-lg border border-slate-300 focus:outline-none focus:border-emerald-500">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold uppercase text-slate-500 mb-1">Mobile Number</label>
+                        <input type="tel" id="userPhone" required placeholder="Apna mobile number likhein" class="w-full px-4 py-2.5 rounded-lg border border-slate-300 focus:outline-none focus:border-emerald-500">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold uppercase text-slate-500 mb-1">Topic / Purpose</label>
+                        <select id="userPurpose" class="w-full px-4 py-2.5 rounded-lg border border-slate-300 focus:outline-none focus:border-emerald-500">
+                            <option value="Donation Inquiry">Donation ke baare me jankari</option>
+                            <option value="Trust Information">Trust ke baare me general information</option>
+                            <option value="Medical Help">Free Medical Help chahiye</option>
+                            <option value="Organize Health Camp">Gaon / Shehar me Camp lagwana hai</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold uppercase text-slate-500 mb-1">Message / Location</label>
+                        <textarea id="userMsg" rows="3" placeholder="Apni baat ya gaon/shehar ka pata likhein..." class="w-full px-4 py-2.5 rounded-lg border border-slate-300 focus:outline-none focus:border-emerald-500"></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-semibold py-3.5 rounded-lg shadow transition flex items-center justify-center gap-2">
+                        <i class="fab fa-whatsapp text-xl"></i> Send via WhatsApp
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-slate-400 py-8 text-center text-sm">
+        <div class="max-w-7xl mx-auto px-4">
+            <p class="text-white font-semibold text-base mb-1">Care Life Humanity Trust</p>
+            <p class="mb-2">Reg. No: 12/03/2026/47 | Darpan ID: UP/2026/1044255 | Amroha, UP</p>
+            <p class="mb-4 text-xs">
+                Phone: +91 95482 76096 &nbsp;|&nbsp; Email: Carelifehumanitytrust@gmail.com
+            </p>
+            <p class="text-xs text-slate-500">&copy; 2026 Care Life Humanity Trust. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button (Bottom Right Corner) -->
+    <a href="https://wa.me/919548276096?text=Namaste,%20mujhe%20Care%20Life%20Humanity%20Trust%20se%20jankari%20/%20donation%20ke%20baare%20me%20baat%20karni%20hai." 
+       target="_blank" 
+       aria-label="Chat on WhatsApp"
+       class="fixed bottom-6 right-6 z-50 bg-emerald-500 hover:bg-emerald-600 text-white px-4 py-3 rounded-full shadow-2xl flex items-center gap-2 transition transform hover:scale-105">
+        <i class="fab fa-whatsapp text-2xl"></i>
+        <span class="font-semibold text-sm hidden sm:inline">WhatsApp Help / Donate</span>
+    </a>
+
+    <!-- JavaScript for Mobile Menu & Direct WhatsApp Submission -->
+    <script>
+        const mobileBtn = document.getElementById('mobile-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        document.getElementById('whatsappForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('userName').value;
+            const phone = document.getElementById('userPhone').value;
+            const purpose = document.getElementById('userPurpose').value;
+            const msg = document.getElementById('userMsg').value;
+
+            const text = *Care Life Humanity Trust Inquiry*%0A%0A*Name:* ${encodeURIComponent(name)}%0A*Phone:* ${encodeURIComponent(phone)}%0A*Purpose:* ${encodeURIComponent(purpose)}%0A*Message:* ${encodeURIComponent(msg)};
+            
+            window.open(https://wa.me/919548276096?text=${text}, '_blank');
+        });
+    </script>
+</body>
+</html>
